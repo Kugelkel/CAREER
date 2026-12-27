@@ -49,7 +49,7 @@ SQL 기반 데이터 정제 및 정합성 검증을 통해 Salesforce 데이터 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=databricks&logoColor=white)
-![PASK](https://img.shields.io/badge/PASK-64748B?style=for-the-badge)
+
 
 <br>
 
